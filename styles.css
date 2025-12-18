@@ -9,22 +9,28 @@ body {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    display: flex;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
 }
 .logo-section {
     position: relative;
-    width:502.844px;
+    height:100vh;
+    /* width: auto; */
 }
 #background {
-    width: 100%;
+    height:100%;
     
 } 
 .logo-bg {
-    padding: 28px 0;
+    
     position: absolute;
     bottom:60%;
     width:100%;
-    background-color: rgba(1, 1, 1, 0.541);
+    
+    background-color: rgba(1, 1, 1, 0.449);
+    padding: 28px 0;
+
     display: flex;
     justify-content: center;
 
@@ -41,14 +47,103 @@ body {
 }
 .bg-author {
     position: absolute;
-    bottom: 18px;
-    left:35%;
+    bottom: 16px;
+    left:32%;
     color: white;
     font-size: 12px;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 .bg-author a {
     text-decoration: underline;
     color:white;
     
+}
+/*-only right side of screen from here on */
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+    height:100vh;
+    justify-content: ;
+    /* padding: 52px;*/
+}
+.content-section h2 {
+    font-weight: 400;
+    text-align:left;
+    margin-right: 65px;
+}
+.cta-sub {
+    background-color: rgba(237, 240, 242, 0.561);
+    padding: 96px 52px 36px;
+    padding-right: 195px;
+}
+.forms-sub {
+    padding: 0 52px 8px;
+    
+    
+    box-shadow: rgba(0, 0, 0, 0.201) 0px 10px 13px 0.2px;
+}
+#signup-form ul{
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 52px;
+    margin-right: 150px;
+    /* padding-bottom: 24px; */
+    
+}
+ul > li > input {
+    width:210px;
+}
+ul li {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+}
+#signup-form label {
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #626460;
+    font-weight: 600;
+}
+label + input {
+    margin-top: 3px;
+    /* height: 20px; */
+    padding: 6px 8px 6px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+}
+#signup-form > ul > li > input:focus {
+    outline: none;
+    border: 1px solid rgb(69, 106, 200);
+    box-shadow: 1px 1px 5px rgba(160, 159, 158, 0.773);
+    
+}
+#signup-form > ul > li > input[type="password"]:invalid {
+    outline:none;
+    border: 1px solid rgb(209, 36, 36);
+}
+.submit-sub {
+    /* margin-bottom: 52px; */
+    background-color: rgba(237, 240, 242, 0.561);
+    padding: 36px 52px 0;
+    height:100%;
+    
+}
+.submit-sub a {
+    text-decoration: none;
+    color: #596D48;
+    font-weight: 600;
+}
+#submit-btn {
+    background-color:#596D48;
+    color:white;
+    width:210px;
+    font-size:medium;
+    font-weight: 500;
+    padding: 8px;
+    border-radius: 6px;
+    border:0;
+    box-shadow: black 1px 1px 3px;
 }
